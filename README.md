@@ -106,4 +106,4 @@ pyinstaller --onefile --windowed --name DiskCleaner-EN disk_cleaner_en.py
 
 ### 📄 License
 
-[MIT License](LICENSE)
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)
